@@ -58,3 +58,8 @@ Final-year project (State Engineer diploma, option SIT, 2025/2026) at the
 - **Host organisation:** Ourquilane
 - **Client:** Yalidine El Djazair Services (Yalidine Express)
 - **Supervisors:** Mr. Mohamed Amir Abbas (ESI) and Mrs. Yasmine Rihane (Ourquilane)
+
+## License
+
+© 2026 Achraf Abdelkebir, all rights reserved: see [LICENSE](LICENSE). You may read, link to and cite this
+documentation. The names and logos of ESI, Ourquilane and Yalidine belong to their owners.
